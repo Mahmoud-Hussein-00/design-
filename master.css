@@ -1,0 +1,514 @@
+*{
+   margin: 0;
+   padding:0;
+   box-sizing: border-box;
+   scroll-behavior: smooth;
+   font-family: 'Poppins', sans-serif;
+}
+
+body{
+background-image:url(https://static.vecteezy.com/system/resources/previews/004/597/155/non_2x/night-sky-over-forest-tree-silhouette-landscape-and-crescent-moon-vector.jpg);
+   background-size:cover;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+   background-position: center;
+}
+
+
+header{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding:10px 50px;
+}
+header h2{
+   color:#ff7200;
+   font-size: 2.5em;
+   font-weight: 700;
+}  
+.main{
+   display: flex;
+   justify-content: space-between;
+}
+.main a{
+   color:white;
+   text-decoration: none;
+   text-transform: uppercase;
+   font-size: 1.1em;
+   font-weight: 500;
+   margin-left: 70px;
+   transition: 0.3s;
+}
+.main a:hover{
+   color:#ff7200;
+   /* border: 2px solid #ff7200;
+   border-radius: 4px; */
+}
+.search{
+   width:330px;
+   position:relative;
+   left:30px;
+   float: left;
+}
+.srch{
+   padding:10px; 
+   border-top-left-radius: 6px;
+   border-bottom-left-radius: 6px;
+   height:40px;
+   width:200px;
+   border:1px solid #ff7200;
+   border-right:none; 
+   background:transparent;
+   float:left;
+   font-size: 16px;
+   margin-top: 8px;
+   color:#fff;
+}
+.btn{
+   background-color: #ff7200;
+   color:#fff;
+   border-bottom-right-radius: 6px;
+   border-top-right-radius: 6px;
+   padding:5px;
+   width:100px;
+   height: 40px;
+   margin-top:8px;
+   font-size:15px;
+   border:1px solid #ff7200;
+}
+.srch:focus{
+   outline: none; 
+}
+.btn:focus{
+   outline:none;
+}
+
+#menu{
+   color: #fff;
+   font-size: 1.7em;
+   padding-top: 10px;
+   z-index: 999;
+   display: none;
+}
+
+section{
+   padding:120px 50px;
+}
+.content{
+   display: flex;
+   justify-content: space-between;
+}
+.text{
+   display: flex;
+   flex-direction: column;
+}
+.text h3{
+   padding-bottom:10px;
+   font-size: 3em;
+   font-weight: 700;
+   color:#fff;
+}
+.text h2{
+   padding-bottom: 10px;
+   font-size: 4.5em;
+   font-weight: 700;
+   color: #ff7200;
+}
+.text span{
+   color: #fff;
+   line-height: 25px;
+   font-size: 1.2em;
+   font-weight: 500;
+}
+.ptn{
+   margin-top:  20px;
+   text-decoration: none;
+   background-color: #ff7200;
+   color:black;
+   font-size: 18px;
+   width:160px;
+   height:40px;
+   border-radius: 10px;
+   text-align: center;
+   padding:10px;
+   text-transform: uppercase;
+   letter-spacing: 1px;
+   transition: 0.6s;
+}
+.ptn:hover{
+   transform: scale(1.1);
+}
+.card{
+   display: flex;
+   flex-direction: column;
+   background-color: black;
+   color:#fff;
+   padding:25px;
+   height:400px;
+   width:280px;
+   border-radius: 10px;
+   opacity: 0.8;
+}
+.card h3{
+   background-color: #fff;
+   color: #ff7200;
+   margin-bottom: 25px;
+   padding:8px;
+   border-radius: 12px;
+   text-align: center;
+   font-size: 1.4em;
+   font-weight: 700;
+}
+.in{
+   background: transparent;
+   color:#fff;
+   border:none;
+   padding:5px;
+   margin-bottom:20px;
+   border-bottom:#ff7200 solid 1px;
+   font-size: 0.9em;
+}
+.in{
+   outline: none;
+}
+.log{
+   background-color: #ff7200;
+   color: black;
+   margin-bottom: 25px;
+   padding:6px;
+   border-radius: 12px;
+   text-align: center;
+   font-size: 1.3em;
+   font-weight: 700;
+   text-decoration: none;
+   transition: 0.5s;
+}
+.log:hover{
+   transform: scale(1.1);
+}
+.acc{
+   font-size: 1em;
+   text-align: center;
+   font-weight: 700;
+}
+.acc .sig{
+   text-decoration: none;
+   color:#ff7200;
+   font-size: 1.2em;
+}
+.acc .login{
+   display: inline-block;
+   margin-top:15px;
+   margin-bottom:15px;
+}
+.icon{
+   text-align: center;
+}
+.icon a{
+   color:#fff;
+   padding-left: 15px;
+   font-size: 1.6em;
+   font-weight: 800;
+}
+
+@media(max-width:1200px){
+   .main a{
+      margin-left: 40px;
+   }
+}
+
+@media(max-width:1100px){
+   .main a{
+      margin-left: 30px;
+   }
+}
+@media(max-width:1050px){
+   .main a{
+      margin-left: 20px;
+   }
+}
+
+@media(max-width:1000px){
+
+   header h2{
+      font-size: 2em;
+   }  
+
+   .main a{
+      margin-left: 15px;
+      font-size: 1em;
+   }
+
+   .srch{
+      height:35px;
+      width:175px;
+   }
+   .btn{
+      width:90px;
+      height: 35px;
+   }
+
+   .text h2{
+      font-size: 3.5em;
+   }
+   .text h3{
+      font-size: 2.4em
+   }
+   .text span{
+      font-size: 1.1em;
+   }
+
+   .card{
+      width: 250px;
+      height: 380px;
+   }
+   .card h3{
+      font-size: 1.2em;
+   }
+   .in{
+      font-size: 0.8em;
+   }
+   .log{
+      font-size: 1.2em;
+   }
+   .acc{
+      font-size: 0.9em;
+   }
+   .acc .sig{
+      font-size: 1.2em;
+   }
+   .icon a{
+      font-size: 1.2em;
+   }
+   .ptn{
+      width: 140px;
+      height: 35px;
+      font-size: 16px;
+   }
+}
+
+@media(max-width:880px){
+   
+
+   .main a{
+      /* margin-left: 10px; */
+      font-size: 0.7em;
+   }
+
+   .srch{
+      height:25px;
+      width:150px;
+      font-size: 12px;
+   }
+   .btn{
+      width:73px;
+      height: 25px;
+      font-size: 12px;
+   }
+
+   .text h2{
+      font-size: 3em;
+   }
+   .text h3{
+      font-size: 1.8em;
+   }
+   .text span{
+      font-size: 0.9em;
+   }
+
+   .card{
+      width: 230px;
+      height: 350px;
+   }
+   .card h3{
+      font-size: 1em;
+   }
+   .in{
+      font-size: 0.7em;
+   }
+   .log{
+      font-size: 1em;
+   }
+   .acc{
+      font-size: 0.8em;
+   }
+   .acc .sig{
+      font-size: 1em;
+   }
+   .icon a{
+      font-size: 1em;
+   }
+   .ptn{
+      width: 130px;
+      height: 35px;
+      font-size: 15px;
+   }
+}
+
+@media(max-width:780px){
+   header h2{
+      font-size: 1.6em;
+   } 
+   .main a{
+      margin-left: 7px;
+      font-size: 0.7em;
+   }
+
+   .srch{
+      height:17px;
+      width:130px;
+      font-size: 11px;
+   }
+   .btn{
+      width:55px;
+      height: 22px;
+      font-size: 10px;
+   }
+
+   .text h2{
+      font-size: 2.5em;
+   }
+   .text h3{
+      font-size: 1.3em;
+   }
+   .text span{
+      font-size: 0.7em;
+   }
+
+   .card{
+      width: 210px;
+      height: 325px;
+   }
+   .card h3{
+      font-size: 0.8em;
+   }
+   .in{
+      font-size: 0.7em;
+   }
+   .log{
+      font-size: 0.8em;
+   }
+   .acc{
+      font-size: 0.7em;
+   }
+   .acc .sig{
+      font-size: 0.8em;
+   }
+   .icon a{
+      font-size: 0.8em;
+   }
+   .ptn{
+      width: 120px;
+      height: 32px;
+      font-size: 13px;
+   }
+}
+
+@media(max-width:500px) , (min-height:1700px){
+   header{
+      /* display: block; */
+      margin-top: 30px;
+      justify-content:left;
+   }
+   header h2{
+      font-size: 3.5em;
+      padding-bottom: 20px;
+      padding-right: 300px;
+   }
+   #menu{
+      display: block;
+      position: relative;
+      top: -10px;
+   }
+   .main{
+      display: none;
+      padding: 120px 30px;
+      margin: 18px 0;
+      position: absolute;
+      top: -8%; 
+      right: -161px;
+      width: 235px;
+      font-size: 1.5em;
+      margin: 156px;
+      padding-bottom: 20px;
+   }
+   .main a{
+      display: block;
+      padding-top: 20px;
+      background-color: #fff;
+      color: #000;
+      padding: 10px;
+   }
+   .search{
+      margin-right: 20px;
+      position: relative;
+      left: -15px;
+      top: -10px;
+      z-index: 999;
+   }
+   .srch{
+      width:215px ;
+      height:50px ;
+   }
+   .btn{
+      width: 110px;
+      height:50px;
+      font-size: 1.3em;
+   }
+   .content{
+      display: block;
+      margin-top: -45px;
+   }
+   .text{
+      padding-bottom: 70px;
+   }
+   .text h3{
+      font-size: 2.8em;
+      padding-bottom: 35px;
+   }
+   .text h2{
+      font-size: 5.5em;
+      padding-bottom: 35px;
+   }
+   .text span{
+      font-size: 0.8em;
+      line-height: 55px;
+   }
+   .ptn {
+      width: 265px;
+      height: 60px;
+      font-size: 35px;
+   }
+   .card{
+      margin-left: 275px;
+      width: 365px;
+      height: 550px;
+   }
+   .card h3{
+      font-size: 1.8em;
+   }
+   .in{
+      font-size: 1.4em;
+      margin-top: 20px;
+   }
+   .log{
+      font-size: 1.9em;
+      margin-top: 20px;
+   }
+   .acc{
+      font-size: 1.6em;
+      margin-top: 10px;
+   }
+   .acc .sig{
+      font-size: 1.1em;
+   }
+   .icon a{
+      font-size: 1.9em;
+      margin-top: 20px;
+   }
+
+}
+
+.show{
+   display: block;
+}
